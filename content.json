@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:46:17.110040",
+  "generated_at": "2026-12-30T23:43:32.779037",
   "title": "Equity Market Signals",
   "content": "Trading signals generated from technical analysis of 7 securities.",
   "summary": {
@@ -12,149 +12,149 @@
   "securities": [
     {
       "ticker": "QQQ",
-      "analysis_date": "2026-12-29T21:45:05.104801",
-      "data_points": 69,
-      "latest_price": 678.67,
-      "latest_date": "2026-12-28T02:00:00",
+      "analysis_date": "2026-12-30T23:42:20.786736",
+      "data_points": 70,
+      "latest_price": 674.72,
+      "latest_date": "2026-12-29T02:00:00",
       "signals": {
         "ma_crossover_10_50": {
           "signal": "BEARISH",
-          "strength": -1.3699971749873339,
+          "strength": -0.627397177815288,
           "reason": "10-day MA below 50-day MA",
-          "ma_short": 662.6510000000001,
-          "ma_long": 671.8553999999999,
-          "price": 678.67
+          "ma_short": 666.943,
+          "ma_long": 671.1538,
+          "price": 674.72
         }
       },
       "indicators": {
-        "ma_10": 662.6510000000001,
-        "ma_50": 671.8553999999999
+        "ma_10": 666.943,
+        "ma_50": 671.1538
       }
     },
     {
       "ticker": "USO",
-      "analysis_date": "2026-12-29T21:45:17.084867",
-      "data_points": 69,
-      "latest_price": 135.5,
-      "latest_date": "2026-12-28T02:00:00",
+      "analysis_date": "2026-12-30T23:42:32.740128",
+      "data_points": 70,
+      "latest_price": 133.13,
+      "latest_date": "2026-12-29T02:00:00",
       "signals": {
         "ma_crossover_10_50": {
           "signal": "BEARISH",
-          "strength": -6.864332842200128,
+          "strength": -6.249048666749698,
           "reason": "10-day MA below 50-day MA",
-          "ma_short": 135.14600000000002,
-          "ma_long": 145.1066,
-          "price": 135.5
+          "ma_short": 135.502,
+          "ma_long": 144.53400000000002,
+          "price": 133.13
         }
       },
       "indicators": {
-        "ma_10": 135.14600000000002,
-        "ma_50": 145.1066
+        "ma_10": 135.502,
+        "ma_50": 144.53400000000002
       }
     },
     {
       "ticker": "SPY",
-      "analysis_date": "2026-12-29T21:45:29.142150",
-      "data_points": 69,
-      "latest_price": 738.58,
-      "latest_date": "2026-12-28T02:00:00",
+      "analysis_date": "2026-12-30T23:42:44.750624",
+      "data_points": 70,
+      "latest_price": 736.27,
+      "latest_date": "2026-12-29T02:00:00",
       "signals": {
         "ma_crossover_10_50": {
           "signal": "BEARISH",
-          "strength": -2.4032394799833483,
+          "strength": -1.8051114311519074,
           "reason": "10-day MA below 50-day MA",
-          "ma_short": 720.211,
-          "ma_long": 737.9456,
-          "price": 738.58
+          "ma_short": 724.095,
+          "ma_long": 737.4060000000001,
+          "price": 736.27
         }
       },
       "indicators": {
-        "ma_10": 720.211,
-        "ma_50": 737.9456
+        "ma_10": 724.095,
+        "ma_50": 737.4060000000001
       }
     },
     {
       "ticker": "GLD",
-      "analysis_date": "2026-12-29T21:45:41.082932",
-      "data_points": 69,
-      "latest_price": 329.02,
-      "latest_date": "2026-12-28T02:00:00",
+      "analysis_date": "2026-12-30T23:42:56.723211",
+      "data_points": 70,
+      "latest_price": 324.24,
+      "latest_date": "2026-12-29T02:00:00",
       "signals": {
         "ma_crossover_10_50": {
           "signal": "BEARISH",
-          "strength": -4.832886377340389,
+          "strength": -4.836446137573872,
           "reason": "10-day MA below 50-day MA",
-          "ma_short": 333.65,
-          "ma_long": 350.5938,
-          "price": 329.02
+          "ma_short": 332.538,
+          "ma_long": 349.43839999999994,
+          "price": 324.24
         }
       },
       "indicators": {
-        "ma_10": 333.65,
-        "ma_50": 350.5938
+        "ma_10": 332.538,
+        "ma_50": 349.43839999999994
       }
     },
     {
       "ticker": "BYDDY",
-      "analysis_date": "2026-12-29T21:45:53.094499",
-      "data_points": 69,
-      "latest_price": 7.0,
-      "latest_date": "2026-12-28T13:00:00",
+      "analysis_date": "2026-12-30T23:43:08.783846",
+      "data_points": 70,
+      "latest_price": 7.28,
+      "latest_date": "2026-12-29T13:00:00",
       "signals": {
         "ma_crossover_10_50": {
           "signal": "BEARISH",
-          "strength": -11.077665555500285,
+          "strength": -10.863857982247778,
           "reason": "10-day MA below 50-day MA",
-          "ma_short": 7.148999999999999,
-          "ma_long": 8.0396,
-          "price": 7.0
+          "ma_short": 7.13,
+          "ma_long": 7.999,
+          "price": 7.28
         }
       },
       "indicators": {
-        "ma_10": 7.148999999999999,
-        "ma_50": 8.0396
+        "ma_10": 7.13,
+        "ma_50": 7.999
       }
     },
     {
       "ticker": "BABA",
-      "analysis_date": "2026-12-29T21:46:05.091625",
-      "data_points": 69,
-      "latest_price": 83.26,
-      "latest_date": "2026-12-28T02:00:00",
+      "analysis_date": "2026-12-30T23:43:20.750862",
+      "data_points": 70,
+      "latest_price": 81.68,
+      "latest_date": "2026-12-29T02:00:00",
       "signals": {
         "ma_crossover_10_50": {
           "signal": "BEARISH",
-          "strength": -9.317523919964307,
+          "strength": -9.176062445793582,
           "reason": "10-day MA below 50-day MA",
-          "ma_short": 84.143,
-          "ma_long": 92.7886,
-          "price": 83.26
+          "ma_short": 83.776,
+          "ma_long": 92.24,
+          "price": 81.68
         }
       },
       "indicators": {
-        "ma_10": 84.143,
-        "ma_50": 92.7886
+        "ma_10": 83.776,
+        "ma_50": 92.24
       }
     },
     {
       "ticker": "IBIT",
-      "analysis_date": "2026-12-29T21:46:17.109991",
-      "data_points": 69,
-      "latest_price": 27.52,
-      "latest_date": "2026-12-28T02:00:00",
+      "analysis_date": "2026-12-30T23:43:32.778982",
+      "data_points": 70,
+      "latest_price": 27.11,
+      "latest_date": "2026-12-29T02:00:00",
       "signals": {
         "ma_crossover_10_50": {
           "signal": "BEARISH",
-          "strength": -26.934531671899208,
+          "strength": -25.92488497783872,
           "reason": "10-day MA below 50-day MA",
-          "ma_short": 26.275,
-          "ma_long": 35.9609,
-          "price": 27.52
+          "ma_short": 26.356,
+          "ma_long": 35.580099999999995,
+          "price": 27.11
         }
       },
       "indicators": {
-        "ma_10": 26.275,
-        "ma_50": 35.9609
+        "ma_10": 26.356,
+        "ma_50": 35.580099999999995
       }
     }
   ]
